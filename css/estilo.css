@@ -1,0 +1,793 @@
+#principal {
+    width: 1200px;
+    height: 800px;
+    background-color: blueviolet;
+    border-radius: 5%;
+    background: linear-gradient(to bottom, #313131, #7a03c4);
+}
+
+#principalderecho {
+    width: 900px;
+    height: 750px;
+    background-color: white;
+    border-radius: 5%;
+    float: right;
+    margin-right: 2%;
+    margin-top: 2%;
+}
+
+#principalizquierdo {
+    width: 230px;
+    height: 750px;
+    border-radius: 5%;
+    float: left;
+    margin-left: 2%;
+    margin-top: 2%;
+}
+
+#principalizquierdoinferior {
+    width: 220px;
+    height: 275px;
+    background: linear-gradient(to bottom, #CF52EB, #9826B9);
+    border-radius: 5%;
+    float: left;
+    margin-left: 4px;
+    margin-top: 30px;
+}
+
+#principalizquierdosuperior {
+    width: 210px;
+    height: 450px;
+    border-radius: 5%;
+    float: left;
+    margin-left: 10px;
+    margin-top: 10px;    
+}
+
+#central {
+    width: 550px;
+    height: 730px;
+    background-color: #ffffff;
+    border-radius: 5%;
+    float: left;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+
+#centralsuper {
+    width: 530px;
+    height: 300px;
+    background-color: #fcfcfc;
+    border-radius: 5%;
+    float: left;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+
+#titulo {
+    width: 510px;
+    height: 40px;
+    background-color: #ffffff;
+    float: left;
+    margin-left: 10px;
+    margin-top: 0;
+}
+
+h1 {
+    text-align: left;
+    margin-top: 10px;
+    font-family: sans-serif, verdana;
+    font-weight: bold;
+}
+
+.imagen {
+    width: 510px;
+    height: 250px;
+    background: linear-gradient(to bottom, #CF52EB, #B039CF, #9826B9, #CF52EB);
+    border-radius: 2vh;
+    float: left;
+    margin-left: 10px;
+    margin-top: 10px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+.carousel-item img {
+    object-fit: cover;
+    height: 250px;
+}
+#bar {
+    float: left;
+    margin-left: 20px;
+    margin-top: 15px;
+    font-family: sans-serif, verdana;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+#publi {
+    margin: 0;
+    margin-left: 30px;
+    margin-top: 40px;
+    font-size: 30px;
+    font-family: sans-serif, verdana;
+    max-width: 180px;
+    color: #ffffff;
+}
+
+#texto {
+    margin-left: 30px;
+    font-size: 10px;
+    font-family: sans-serif, verdana;
+    width: 180px;
+    color: #ffffff;
+}
+
+#boton1 {
+    margin-left: 30px;
+    margin-top: 7px;
+    width: 120px;
+    height: 30px;
+    background-color: #fffeff;
+    border-radius: 2vh;
+    border: none;
+    cursor: pointer;
+}
+
+#boton1:hover {
+    background: #38056e9a;
+    color: #ffffff;
+    transform: scale(1.2);
+}
+
+#imagen-persona {
+    height: 300px;
+    width: auto;
+    position: absolute;
+    bottom: 0;
+    right: 15px;
+    z-index: 5;
+}
+
+#centralinfer {
+    width: 530px;
+    height: 420px;
+    background-color: transparent;
+    border-radius: 5%;
+    float: left;
+    margin-left: 10px;
+    margin-top: 1px;
+}
+
+#list{
+    background-color: white;
+    float: left;
+    margin-left: 10px;
+    margin-top: 10px;
+    width: 510px; 
+    height: 130px;
+}
+
+#musica{
+    background: linear-gradient(to bottom, #CF52EB, #1B0040);
+    float: left;
+    margin-left: 10px;
+    margin-top: 10px;
+    width: 290px; 
+    height: 330px;
+    border-radius: 2vh;
+}
+
+#artistas{
+    background-color: rgb(255, 255, 255);
+    float: left;
+    margin-left: 10px;
+    margin-top: 10px;
+    width: 290px; 
+    height: 265px;
+    flex-direction: column;
+}
+
+#tituloart{
+    background-color: white;
+    float: left;
+    margin-left: 10px;
+    margin-top: 10px;
+    width: 290px; 
+    height: 35px;
+}
+
+#barra{
+    background-color: white;
+    float: left;
+    margin-left: 10px;
+    margin-top: 10px;
+    width: 290px; 
+    height: 40px; 
+}
+
+#tendencia{
+    background-color: white;
+    float: left;
+    margin-left: 10px;
+    margin-top: 10px;
+    width: 510px; 
+    height: 140px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#titulo2{
+    background-color: white;
+    float: left;
+    margin-left: 10px;
+    margin-top: 10px;
+    width: 510px; 
+    height: 40px;
+}
+
+#play{
+    background-color: white;
+    float: left;
+    margin-left: 10px;
+    margin-top: 10px;
+    width: 510px; 
+    height: 40px; 
+}
+
+#derecho {
+    background-color: transparent;
+    width: 310px;
+    height: 730px;
+    border-radius: 5px;
+    float: left;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+
+#tende {
+    text-align: left;
+    margin-top: 10px;
+    font-family: sans-serif, verdana;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.cancion-item {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    font-family: sans-serif, verdana;
+}
+
+.numero {
+    font-weight: bold;
+    font-size: 14px;
+    margin-right: 15px;
+    color: #333;
+}
+
+.icono-cancion {
+    width: 35px;
+    height: 35px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-right: 15px;
+    background-color: white;
+    border: 1px solid #e27272;
+    
+}
+
+.info-cancion {
+    width: 120px;
+}
+
+.nombre-cancion {
+    margin: 0;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.artista-cancion {
+    margin: 0;
+    font-size: 11px;
+    color: #666;
+}
+
+.barra-progreso {
+    flex-grow: 1;
+    height: 40px;
+    background: #d1bde6;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-right: 10px;
+    position: relative;
+    margin-left: 15px;
+}
+
+.tiempo-actual {
+    font-size: 12px;
+    color: #7a03c4;
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.btn-play-mini {
+    width: 25px;
+    height: 25px;
+    background-color: #7a03c4;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+}
+
+.btn-play-mini:hover {
+    transform: scale(1.1);
+    background-color: #9826B9;
+}
+
+#playlist{
+    text-align: left;
+    margin-top: 10px;
+    font-family: sans-serif, verdana;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/* --- NUEVOS ESTILOS PARA LA PLAYLIST CON VIDRIO --- */
+.card-playlist {
+    position: relative;
+    float: left;
+    width: 100px;
+    height: 100px;
+    margin-top: 10px;
+    margin-left: 18px; /* Ajustado para distribución uniforme */
+
+}
+
+/* Reajuste de tus IDs originales */
+#brat, #lana, #cuarteto, #poncho {
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 2vh;
+    object-fit: cover;
+}
+
+.glass-info {
+    position: absolute;
+    bottom: 6px;
+    left: 6px;
+    right: 6px;
+    height: 38px;
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 6px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.texto-glass {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.song-name {
+    margin: 0;
+    font-size: 8.5px;
+    font-weight: bold;
+    color: white;
+    font-family: sans-serif;
+    white-space: nowrap;
+}
+
+.artist-name {
+    margin: 0;
+    font-size: 6.5px;
+    color: rgba(255, 255, 255, 0.9);
+    font-family: sans-serif;
+    white-space: nowrap;
+}
+
+.play-glass {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: white;
+    border: none;
+    color: #000000;
+    font-size: 9px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.play-glass:hover {
+    transform: scale(1.1);
+    background-color: #2c0138cb;
+    color: white;
+}
+/* --- FIN NUEVOS ESTILOS --- */
+
+#busqueda{
+    background-color: rgba(218, 210, 209, 0.377);
+    width: 210px;
+    height: 30px;
+    border-radius: 2vh ;
+    border: 1px solid #000000;
+    float: right;
+    margin-right: 30px;
+    margin-top: 6px;
+}
+
+#serch{
+    width: 25px;
+    height: 25px;
+    margin-top: 2px;
+    margin-left: 5px;
+}
+
+#noti:hover{
+    transform: scale(1.1);
+}
+
+#top{
+    text-align: left;
+    margin-top: 10px;
+    font-family: sans-serif, verdana;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.-top {
+    display: flex;
+    width: 100%;
+    font-family: sans-serif, verdana;
+}
+
+.icono-top{
+    width: 70px;
+    height: 70px;
+    margin-left: 10px;
+    border-radius: 2vh;
+    object-fit: cover;
+}
+
+
+.info-artista-top {
+    width: 120px;
+}
+
+.nombre-top{
+    margin: 15px 0 2px 0;
+    margin-left: 10px;
+    font-family: sans-serif, verdana;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.artista-top {
+    margin: 0;
+    margin-left: 10px;
+    font-size: 11px;
+    color: #666;
+}
+
+.-top1 {
+    display: flex;
+    width: 100%;
+    font-family: sans-serif, verdana;
+}
+.icono-top1 {
+    width: 70px;
+    height: 70px;
+    margin-top: 10px;
+    margin-left: 10px;
+    border-radius: 2vh;
+    object-fit: cover;
+}
+
+.info-artista-top1{
+    width: 120px;
+}
+
+.nombre-top1{
+    margin: 15px 0 2px 0;
+    margin-left: 10px;
+    font-family: sans-serif, verdana;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.artista-top1 {
+    margin: 0;
+    margin-left: 13px;
+    font-size: 11px;
+    color: #666;
+}
+
+.-top2 {
+    display: flex;
+    width: 100%;
+    font-family: sans-serif, verdana;
+}
+.icono-top2 {
+    width: 70px;
+    height: 70px;
+    margin-top: 10px;
+    margin-left: 10px;
+    border-radius: 2vh;
+    object-fit: cover;
+}
+
+.info-artista-top2{
+    width: 120px;
+}
+
+.nombre-top2{
+    margin: 15px 0 2px 0;
+    margin-left: 10px;
+    font-family: sans-serif, verdana;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.artista-top2 {
+    margin: 0;
+    margin-left: 13px;
+    font-size: 11px;
+    color: #666;
+}
+
+/*Estilo izquiero*/
+
+/* Estilos para los iconos de imagen en el menú */
+.nav-icon {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    margin-right: 12px;
+}
+
+/* Ajuste del marco del Avatar */
+.user-icon-frame {
+    width: 60px;
+    height: 60px;
+    
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+#avatarimg {
+    width: 70px;
+    height: 70px;
+}
+
+/* Títulos y Listas */
+#nom {
+    font-size: 28px;
+    font-weight: bold;
+    line-height: 1;
+    margin-bottom: 25px;
+    color: white;
+}
+
+
+.sidebar-title {
+    font-size: 14px;
+    font-weight: 800;
+    color: white;
+    margin-top: 20px;
+    opacity: 0.9;
+}
+
+.sidebar-list {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar-list li {
+    color: white;
+    font-size: 15px;
+    padding: 8px 0;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    margin-top: -11px;
+}
+
+.sidebar-list li:hover {
+    background-color: #dc08f850;
+    border-radius: 5px;
+    transform: scale(1);
+    color: #000;
+
+}
+
+/* Tarjeta Inferior (Lyrics) */
+#principalizquierdoinferior {
+    padding: 15px;
+}
+
+.lyrics-card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    color: white;
+}
+
+
+
+.lyrics-header {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.lyrics-thumb {
+    width: 45px;
+    height: 45px;
+    border-radius: 10px;
+}
+
+.lyrics-song { margin: 0; font-weight: bold; font-size: 14px; }
+.lyrics-artist { margin: 0; font-size: 12px; opacity: 0.8; }
+
+.lyrics-content {
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.lyrics-content p { margin: 0; }
+
+.lyrics-footer {
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.share-btn {
+    width: 20px;
+    align-self: flex-end;
+    cursor: pointer;
+    margin-bottom: 5px;
+}
+
+.lyrics-label {
+    font-size: 10px;
+    text-transform: uppercase;
+    opacity: 0.7;
+    margin: 0;
+}
+
+.lyrics-infe{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.lyrics-foto {
+     width: 140px;
+    height: 140px;
+    margin-top: -10px;
+    margin-left: -10px;
+    border-radius: 2vh;
+}
+
+.lyrics-nom1 { 
+    margin: 0;
+    color: #ffffff;
+    margin-left: 10px;
+    margin-top: 20px;
+   line-height: 0.9;
+    font-family: sans-serif, verdana;
+    font-weight: bold;
+    font-size: 30px;
+}
+.lyrics-nom2 { 
+    margin: 0; 
+    font-size: 15px;
+    margin-left: 10px;
+    opacity: 0.8; }
+
+
+.player-container {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.progress-area {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 25px;
+}
+
+.time-text {
+    font-size: 10px;
+    color: rgba(255, 255, 255, 0.8);
+    font-family: sans-serif;
+}
+
+.bar-bg {
+    flex-grow: 1;
+    height: 4px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 2px;
+}
+
+.bar-fill {
+    width: 35%; /* Controla el avance aquí */
+    height: 100%;
+    background: #fff;
+    border-radius: 2px;
+}
+
+.main-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.ctrl-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    opacity: 0.9;
+}
+
+.ctrl-btn.small {
+    font-size: 16px;
+    opacity: 0.6;
+}
+
+.play-pause-circle {
+    width: 45px;
+    height: 45px;
+    background: white;
+    border: none;
+    border-radius: 50%;
+    color: #4b1d8e; /* Morado oscuro para el icono */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.3s ease;
+}
+
+.play-pause-circle:hover {
+    transform: scale(1.05);
+}
+
+#musica {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    justify-content: space-between;
+    align-items: center;
+}
